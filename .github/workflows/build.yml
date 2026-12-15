@@ -79,6 +79,7 @@ jobs:
           # shipped green with no Windows build at all because the glob pointed at the old
           # output name and this step shrugged. Anyone downloading was handed nothing.
           if-no-files-found: error
+          retention-days: 1
 
   # Building is not running. This job launches the packaged app and checks that the window
   # opens, the preload bridge loads, and a file round-trips through it -- the three failures
